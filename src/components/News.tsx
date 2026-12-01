@@ -5,7 +5,7 @@ const newsItems = [
   {
     date: "November 2026",
     title: "Emily's PhD defence",
-    description: "Emily Ip has succesfully defended her PhD thesis. Congratulations!",
+    description: "Emily Ip has successfully defended her PhD thesis. Congratulations!",
     image: "https://diliberg.github.io/websiteDiLibertoLabImages/2026emilyviva.jpg"
   },
   {
@@ -36,7 +36,7 @@ const newsItems = [
   {
     date: "July 2026",
     title: "Amir's PhD defence",
-    description: "Amirhossein Chalehchaleh has succesfully defended his PhD thesis on methods towards realistic tasks and scenarios. Congratulations!",
+    description: "Amirhossein Chalehchaleh has successfully defended his PhD thesis on methods towards realistic tasks and scenarios. Congratulations!",
     image: "https://diliberg.github.io/websiteDiLibertoLabImages/amir_graduation.jpeg"
   },
   {

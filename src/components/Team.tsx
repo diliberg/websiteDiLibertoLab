@@ -64,16 +64,6 @@ const teamMembers = {
   ],
   phd: [
     {
-      name: "Emily Ip",
-      role: "PhD Candidate",
-      keywords: ["Speech perception", "Statistical learning", "Perspective taking"],
-      publications: [
-        { title: "EJN, 2026", link: "https://onlinelibrary.wiley.com/doi/full/10.1111/ejn.70496" },
-        { title: "BioRxiv, 2025", link: "https://www.biorxiv.org/content/10.1101/2025.09.23.674728v1"}
-      ],
-      photo: "https://diliberg.github.io/websiteDiLibertoLabImages/M1.jpg"
-    },
-    {
       name: "Martin Winchester",
       role: "PhD Candidate",
       keywords: ["Speech communication", "Music perception", "EEG", "CNSP"], 

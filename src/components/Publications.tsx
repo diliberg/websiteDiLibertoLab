@@ -49,6 +49,13 @@ const latestPublications: Publication[] = [
 
 const latestPreprints: Publication[] = [
   {
+    title: "Towards an analytical framework for investigating the neurophysiological influence of social context in speech perception",
+    authors: "EYJ Ip, A Igoe, BR Cowan, GM Di Liberto",
+    journal: "BioRxiv",
+    year: "in review",
+    link: "https://www.biorxiv.org/content/10.64898/2026.11.05.764590v1"
+  },
+  {
     title: "Investigating neural speech processing with functional near infrared spectroscopy: considerations for temporal response functions",
     authors: "J Wilrotha, NS Silva, A Tafakkor, B de Avo Mesquita, EYJ Ip, B Lau, J Hannah and GM Di Liberto",
     journal: "BioRxiv",

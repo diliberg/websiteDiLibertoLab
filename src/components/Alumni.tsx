@@ -16,6 +16,17 @@ type TeamMember = {
 
 const teamMembers = {
   pastPhD: [
+    {
+      name: "Emily Ip",
+      role: "PhD Graduate",
+      keywords: ["Speech perception", "Statistical learning", "Perspective taking"],
+      publications: [
+        { title: "EJN, 2026", link: "https://onlinelibrary.wiley.com/doi/full/10.1111/ejn.70496" },
+        { title: "BioRxiv, 2025", link: "https://www.biorxiv.org/content/10.1101/2025.09.23.674728v1"},
+        { title: "BioRxiv, 2026", link: "https://www.biorxiv.org/content/10.64898/2026.11.05.764590v1"}
+      ],
+      photo: "https://diliberg.github.io/websiteDiLibertoLabImages/M1.jpg"
+    },
         {
       name: "Sara Carta",
       role: "PhD Graduate",
