@@ -3,6 +3,12 @@ import { ChevronLeft, ChevronRight, ExternalLink, MapPin } from 'lucide-react';
 
 const newsItems = [
   {
+    date: "December 2026",
+    title: "Giovanni receives Trinity Innovation Award 2026",
+    description: "Giovanni Di Liberto has been awarded a Ones-to-Watch Trinity Innovation Award, recognising emerging entrepreneurial academics. Congratulations!",
+    image: "https://diliberg.github.io/websiteDiLibertoLabImages/2026emilyviva.jpg"
+  },
+  {
     date: "November 2026",
     title: "Emily's PhD defence",
     description: "Emily Ip has successfully defended her PhD thesis. Congratulations!",

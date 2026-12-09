@@ -38,6 +38,12 @@ const slides = [
 
 const newsItems = [
   {
+    date: "December 2026",
+    title: "Giovanni receives Trinity Innovation Award 2026",
+    description: "Giovanni Di Liberto has been awarded one of six Ones-to-Watch Trinity Innovation Awards, recognising emerging entrepreneurial academics. Congratulations!",
+    image: "https://diliberg.github.io/websiteDiLibertoLabImages/2026emilyviva.jpg"
+  },
+  {
     date: "November 2026",
     title: "Emily's PhD defence",
     description: "Emily Ip has succesfully defended her PhD thesis. Congratulations!",
@@ -67,12 +73,6 @@ const newsItems = [
     description: "Our work on the NEUME project has been featured in a recent article in Horizon Magazine!",
     image: "https://diliberg.github.io/websiteDiLibertoLabImages/horizon_logo.jpg",
     link: "https://projects.research-and-innovation.ec.europa.eu/en/horizon-magazine/what-music-reveals-about-human-brain"
-  },
-  {
-    date: "July 2026",
-    title: "Amir's PhD defence",
-    description: "Amirhossein Chalehchaleh has succesfully defended his PhD thesis on methods towards realistic tasks and scenarios. Congratulations!",
-    image: "https://diliberg.github.io/websiteDiLibertoLabImages/amir_graduation.jpeg"
   }
  ];
 
