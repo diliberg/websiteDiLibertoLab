@@ -41,7 +41,7 @@ const newsItems = [
     date: "December 2026",
     title: "Giovanni receives Trinity Innovation Award 2026",
     description: "Giovanni Di Liberto has been awarded one of six Ones-to-Watch Trinity Innovation Awards, recognising emerging entrepreneurial academics. Congratulations!",
-    image: "https://diliberg.github.io/websiteDiLibertoLabImages/2026emilyviva.jpg"
+    image: "https://diliberg.github.io/websiteDiLibertoLabImages/giovanni_innovation_award.jpg"
   },
   {
     date: "November 2026",
